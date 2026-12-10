@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Käidex OÜ raamatupidamine</title>
+<meta name="claude:search" content="Ühelehine eestikeelne koduleht väikese raamatupidamisbüroo jaoks: teenused, töö käik, büroo tutvustus, hinnapaketid koos sellega, mis on hinnas ja mis mitte, majandusaasta aruande pakkumine ja kontakt. Ülaosas on kuu töögraafik dokumentide kogumise, kontrolli ning TSD ja KMD tähtaegadega. Helehall, must ja punane, puhas Šveitsi stiilis paigutus.">
+<meta name="description" content="Käidex OÜ: väike ja paindlik raamatupidamisbüroo mikro- ja väikeettevõtetele. Igakuine raamatupidamine, TSD ja KMD, palgaarvestus ja majandusaasta aruanne. Töötame Merit Aktiva ja e-arveldajaga.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday business, calm, small and personal
+   IDEA a bookkeeper's month planner: the monthly cycle with real tax deadlines
+   PICTURE full-width month strip: 31 days, document days, control, TSD 10th, KMD 20th
+   COLOUR steel panel, black ink, white ground, alarm red for deadlines
+   TYPE Inter Tight 700 display + Inter text
+   LAYOUT title across top, month strip full width beneath; phone: title, strip, list */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191c);--ink:light-dark(#111315,#eef1f3);--soft:light-dark(#4a5056,#a9b1b8);--panel:light-dark(#d5dbe0,#22272b);--line:light-dark(#b6bec5,#353c42);--red:#e8251a;--card:light-dark(#eef1f3,#1c2024)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:19px;line-height:1.25}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--red);border-color:var(--red);color:#fff}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;min-height:64px}
+.logo{font-family:"Inter Tight",sans-serif;font-weight:700;font-size:20px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:14px;height:14px;background:var(--red);display:inline-block}
+.nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0;padding:0;font-size:15px}
+.nav ul a{text-decoration:none;color:var(--soft);display:inline-block;padding:10px 0}
+.nav ul a:hover{color:var(--ink)}
+@media(max-width:600px){.nav ul{gap:0 16px;font-size:14px}.nav .wrap{padding-block:8px}}
+</style>
+<nav class="nav" aria-label="Peamenüü">
+  <div class="wrap">
+    <a class="logo" href="#"><i aria-hidden="true"></i>Käidex</a>
+    <ul>
+      <li><a href="#teenused">Teenused</a></li>
+      <li><a href="#too-kaik">Töö käik</a></li>
+      <li><a href="#meist">Meist</a></li>
+      <li><a href="#hinnad">Hinnad</a></li>
+      <li><a href="#aastaaruanne">Aastaaruanne</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+  </div>
+</nav>
+
+<style>
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 56px;align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.hero h1{font-size:clamp(34px,5vw,56px)}
+.hero .lead{font-size:18px;color:var(--soft);max-width:34em;margin-bottom:22px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.month{background:var(--panel);border-radius:10px;padding:clamp(18px,3vw,32px);margin:0}
+.month .cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;margin-bottom:18px}
+.month .cap b{font-family:"Inter Tight",sans-serif;font-size:20px}
+.month .cap span{color:var(--soft);font-size:14px}
+.track{display:grid;grid-template-columns:repeat(31,minmax(0,1fr));gap:2px}
+.d{height:54px;background:color-mix(in srgb,var(--bg) 70%,transparent);border-radius:2px}
+.blk{grid-row:1;height:54px;border-radius:3px;display:flex;align-items:center;padding:0 10px;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden}
+.blk.docs{background:var(--ink);color:var(--bg)}
+.blk.chk{background:color-mix(in srgb,var(--ink) 55%,var(--panel));color:var(--bg)}
+.blk.due{background:var(--red);color:#fff;justify-content:center;padding:0}
+.nums{display:grid;grid-template-columns:repeat(31,minmax(0,1fr));gap:2px;margin-top:6px;font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums}
+.nums span{text-align:center}
+.legend{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 24px;margin:24px 0 0;padding:20px 0 0;border-top:1px solid var(--line);list-style:none}
+.legend li{display:grid;gap:4px;align-content:start}
+.legend .day{font-family:"Inter Tight",sans-serif;font-size:28px;font-weight:700;white-space:nowrap;line-height:1}
+.legend .day.r{color:var(--red)}
+.legend p{font-size:15px;color:var(--soft)}
+.legend strong{color:var(--ink);font-weight:600}
+@media(max-width:900px){.hero .top{grid-template-columns:minmax(0,1fr)}.legend{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.d,.blk{height:44px}.blk.docs,.blk.chk{font-size:0;padding:0}.nums span:not(.k){visibility:hidden}.legend{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div class="top">
+      <h1>Raamatupidamine mikro- ja väikeettevõttele</h1>
+      <div>
+        <p class="lead">Oleme väike büroo ja see on meie eelis: tunneme iga kliendi ettevõtet, vastame kiiresti ja kohandame töö sinu vajaduste järgi. Deklaratsioonid on tähtajaks esitatud ja kui midagi on puudu, saad sellest kohe teada.</p>
+        <div class="acts">
+          <a class="btn main" href="#kontakt">Küsi hinnapakkumist</a>
+          <a class="btn" href="#hinnad">Vaata hindu</a>
+        </div>
+      </div>
+    </div>
+
+    <figure class="month" aria-label="Igakuise töö ajakava">
+      <div class="cap"><b>Üks kuu meie laual</b><span>Kuupäevad järgmises kuus, kui eelmise kuu raamatupidamine lõpetatakse</span></div>
+      <div class="track" aria-hidden="true">
+        <div class="blk docs" style="grid-column:1/6">Palk ja pank</div>
+        <div class="blk due" style="grid-column:6/11">TSD</div>
+        <div class="blk chk" style="grid-column:11/16">Kontroll</div>
+        <div class="blk due" style="grid-column:16/21">KMD</div>
+        <div class="d"></div><div class="d"></div><div class="d"></div><div class="d"></div><div class="d"></div>
+        <div class="d"></div><div class="d"></div><div class="d"></div><div class="d"></div><div class="d"></div><div class="d"></div>
+      </div>
+      <div class="nums" aria-hidden="true"></div>
+      <ol class="legend">
+        <li><span class="day">1.–5.</span><p><strong>Palgaarvestus ja pangaväljavõte.</strong> Arved jõuavad meieni jooksvalt, soovi korral otse e-postist.</p></li>
+        <li><span class="day r">5.–10.</span><p><strong>TSD esitamine.</strong> Palgamaksud on deklareeritud 10. kuupäevaks.</p></li>
+        <li><span class="day">10.–15.</span><p><strong>Dokumentide kontroll.</strong> Saad ühe nimekirja dokumentidest, mis on veel puudu.</p></li>
+        <li><span class="day r">15.–20.</span><p><strong>KMD esitamine</strong> 20. kuupäevaks, kui oled käibemaksukohustuslane.</p></li>
+      </ol>
+    </figure>
+  </div>
+</header>
+
+<style>
+.svc{background:var(--card)}
+.svc .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 56px;align-items:end;margin-bottom:36px}
+.svc .head p{color:var(--soft)}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line);border-radius:8px;overflow:hidden}
+.grid4 article{background:var(--bg);padding:24px 22px 28px;display:grid;align-content:start;gap:10px}
+.grid4 .n{width:36px;height:36px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center}
+.grid4 .n svg{width:18px;height:18px}
+.grid4 p{font-size:15px;color:var(--soft)}
+.tools{margin-top:20px;font-size:15px;color:var(--soft)}
+.tools b{color:var(--ink)}
+@media(max-width:900px){.svc .head{grid-template-columns:minmax(0,1fr)}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid4{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band svc" id="teenused">
+  <div class="wrap">
+    <div class="head">
+      <h2>Teenused</h2>
+      <p>Meil on kogemusi eri valdkondade ettevõtetega, toitlustusest investeerimisettevõteteni. Kui sinu olukord ei mahu ühegi paketi alla, kirjuta meile ja leiame lahenduse.</p>
+    </div>
+    <div class="grid4">
+      <article>
+        <span class="n" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 2h10v14H4z"/><path d="M7 6h4M7 10h4"/></svg></span>
+        <h3>Igakuine raamatupidamine</h3>
+        <p>Ostu- ja müügiarvete kirjendamine, pangaväljavõtete sidumine arvetega, kuu lõpetamine ja nõu jooksvates küsimustes.</p>
+      </article>
+      <article>
+        <span class="n" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l4 4 8-9"/></svg></span>
+        <h3>Maksudeklaratsioonid</h3>
+        <p>TSD ja KMD koostamine ja esitamine tähtajaks, sealhulgas EL-i tehingute ja pöördkäibemaksu käsitlemine.</p>
+      </article>
+      <article>
+        <span class="n" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="6" r="3"/><path d="M3 16c1-3 3-4 6-4s5 1 6 4"/></svg></span>
+        <h3>Palgaarvestus</h3>
+        <p>Töötasud, puhkusetasud, maksud ja TSD lisad. Töötajate registri muudatused kokkuleppel.</p>
+      </article>
+      <article>
+        <span class="n" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 15V8M8 15V4M13 15v-5"/></svg></span>
+        <h3>Majandusaasta aruanne</h3>
+        <p>Koostame aruande ja aitame selle e-äriregistris esitada. Aruande allkirjastab juhatuse liige.</p>
+      </article>
+    </div>
+    <p class="tools">Töötame programmides <b>Merit Aktiva</b> ja <b>e-arveldaja</b>. Kui kasutad juba üht neist, ei pea sa tarkvara vahetama.</p>
+  </div>
+</section>
+
+<style>
+.flow .cols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px 64px;align-items:start}
+.steps{list-style:none;margin:28px 0 0;padding:0;counter-reset:s}
+.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 16px;padding:20px 0;border-top:1px solid var(--line);counter-increment:s}
+.steps li::before{content:counter(s);grid-row:span 2;font-family:"Inter Tight",sans-serif;font-weight:700;font-size:30px;line-height:1}
+.steps p{color:var(--soft)}
+.tip{background:var(--panel);border-radius:10px;padding:28px 26px;position:sticky;top:88px}
+.tip h3{margin-bottom:14px}
+.tip ul{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.tip li{padding-left:22px;position:relative;font-size:15px}
+.tip li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;background:var(--red)}
+@media(max-width:900px){.flow .cols{grid-template-columns:minmax(0,1fr)}.tip{position:static}}
+</style>
+<section class="band flow" id="too-kaik">
+  <div class="wrap cols">
+    <div>
+      <h2>Kuidas töö käib</h2>
+      <ol class="steps">
+        <li><h3>Tutvumine</h3><p>Täidad lühikese küsimustiku: millega ettevõte tegeleb, kas on töötajaid, kas oled käibemaksukohustuslane ja kuidas raamatupidamine on seni korraldatud.</p></li>
+        <li><h3>Kokkulepe</h3><p>Lepime kokku, kuidas arved ja pangaväljavõtted meieni jõuavad. Soovi korral seadistame arvete automaatse edastamise e-postist, nii et kuu lõpus ei pea neid käsitsi kokku koguma.</p></li>
+        <li><h3>Deklaratsioonid ja kontroll</h3><p>TSD esitame 10. kuupäevaks. Seejärel võrdleme pangaliikumisi ja dokumente ning saadame ühe nimekirja puuduvatest dokumentidest, mitte kümme eraldi küsimust. KMD esitame 20. kuupäevaks.</p></li>
+        <li><h3>Jooksev suhtlus</h3><p>Kui märkame midagi, mis vajab sinu otsust või tähelepanu, anname sellest teada ka siis, kui sa ise ei küsinud.</p></li>
+        <li><h3>Aasta lõpp</h3><p>Kontrollime põhivara, kulumi, omaniku tehingud ja saldod ning koostame majandusaasta aruande.</p></li>
+      </ol>
+    </div>
+    <aside class="tip">
+      <h3>Mida saad ise lihtsamaks teha</h3>
+      <ul>
+        <li>Suuna kõik ostuarved ühele e-posti aadressile.</li>
+        <li>Koosta müügiarved raamatupidamisprogrammis, mitte Wordis või Excelis.</li>
+        <li>Hoia ettevõtte ja isiklikud kulud eraldi kontodel.</li>
+        <li>Kui maksid ettevõtte kulu isiklikult, saada tšekk kohe, mitte aasta lõpus.</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<style>
+.us{background:var(--card)}
+.us .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px 64px;align-items:start}
+.us .lead2{color:var(--soft);margin-top:16px;font-size:17px}
+.ppl{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.ppl article{background:var(--bg);border-radius:10px;padding:26px 24px;display:grid;gap:10px;align-content:start;border-top:4px solid var(--ink)}
+.ppl article:first-child{border-top-color:var(--red)}
+.ppl p{font-size:15px;color:var(--soft)}
+.vals{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.ref{font-size:15px;color:var(--soft);margin-top:4px}
+.vals span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px;font-weight:500}
+@media(max-width:900px){.us .cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.ppl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band us" id="meist">
+  <div class="wrap cols">
+    <div>
+      <h2>Kes me oleme</h2>
+      <p class="lead2">Käidex on kahe raamatupidajaga väike büroo. Tegutseme teadlikult väikeses mahus, et oleksime iga kliendi ettevõtte ja selle eripäradega kursis.</p>
+    </div>
+    <div class="ppl">
+      <article>
+        <h3>Pikaajaline kogemus</h3>
+        <p>Pearaamatupidajal on finantsisti ja raamatupidajana üle 30 aasta kogemust. Keerulisemates küsimustes konsulteerime alati pearaamatupidajaga. Täiendame end pidevalt maksu- ja erialakoolitustel.</p>
+      </article>
+      <div class="vals" aria-label="Meie põhimõtted">
+        <span>Sõbralikkus ja vastutulelikkus</span><span>Põhjalikkus</span><span>Probleemide eos ennetamine</span><span>Tihe suhtlus</span>
+      </div>
+      <p class="ref">Meie kliendid on teenusega rahul ja on meid ka tuttavatele edasi soovitanud.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.price{background:var(--bg)}
+.price .pk article,.price .extra>div:first-child{background:var(--card)}
+.price .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 56px;align-items:end;margin-bottom:32px}
+.price .head p{color:var(--soft)}
+.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+.pk article{background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:26px 24px;display:grid;grid-template-rows:auto auto 1fr;gap:14px}
+.pk article.hi{border-color:var(--ink)}
+.pk .tag{font-size:14px;font-weight:600;color:var(--red)}
+.pk .p{font-family:"Inter Tight",sans-serif;font-weight:700;font-size:clamp(34px,4vw,44px);line-height:1;white-space:nowrap}
+.pk .p small{font-family:Inter,sans-serif;font-size:15px;font-weight:500;color:var(--soft);margin-left:4px}
+.pk .p span{font-family:Inter,sans-serif;font-size:15px;font-weight:500;color:var(--soft);display:block;margin-bottom:6px}
+.pk ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px;align-content:start}
+.pk li{padding-left:24px;position:relative}
+.pk li::before{content:"";position:absolute;left:2px;top:.45em;width:12px;height:7px;border-left:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(-45deg)}
+.pk li.no{color:var(--soft)}
+.pk li.no::before{width:12px;height:0;border-left:0;border-bottom:2px solid var(--soft);transform:none;top:.75em}
+.extra{margin-top:16px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px}
+.extra>div{background:var(--bg);border-radius:10px;padding:24px}
+.extra h3{margin-bottom:12px}
+.extra table{width:100%;border-collapse:collapse;font-size:15px}
+.extra td{padding:10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.extra td:last-child{text-align:right;white-space:nowrap;padding-left:16px;color:var(--soft)}
+.extra tr:last-child td{border-bottom:0}
+.extra .own{background:var(--ink);color:var(--bg);display:grid;align-content:space-between;gap:18px}
+.extra .own p{opacity:.85}
+.extra .own .btn{border-color:var(--bg);color:var(--bg);justify-self:start}
+.extra .own .btn:hover{border-color:var(--red)}
+.note{margin-top:16px;font-size:14px;color:var(--soft)}
+@media(max-width:900px){.price .head,.extra{grid-template-columns:minmax(0,1fr)}.pk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band price" id="hinnad">
+  <div class="wrap">
+    <div class="head">
+      <h2>Hinnad</h2>
+      <p>Allpool on orienteeruvad alghinnad. Lõplik hind sõltub dokumentide arvust, töötajatest ja käibemaksukohustusest ning lepitakse kokku enne töö algust. Aktiivsema ettevõtte puhul võime alustada tegeliku mahu järgi ja paari kuu pärast kuutasu fikseerida, et kulu oleks ette teada. Kui maht oluliselt muutub, räägime uue hinna läbi enne, mitte tagantjärele.</p>
+    </div>
+    <div class="pk">
+      <article>
+        <div><div class="tag">Vähe tehinguid</div><h3>Ainult deklaratsioonid</h3></div>
+        <div class="p"><span>alates</span>30 €<small>/kuu</small></div>
+        <ul>
+          <li>TSD ja KMD esitamine tähtajaks</li>
+          <li>Kirjendused ja kontroll tehakse aasta lõpus koos aastaaruandega</li>
+          <li class="no">Igakuist puuduvate dokumentide nimekirja ei ole</li>
+          <li class="no">Konsultatsioon ei ole hinnas</li>
+        </ul>
+      </article>
+      <article class="hi">
+        <div><div class="tag">Kõige levinum</div><h3>Igakuine raamatupidamine</h3></div>
+        <div class="p"><span>alates</span>45 €<small>/kuu</small></div>
+        <ul>
+          <li>Ostu- ja müügiarved, pangaväljavõtted, kuu lõpetamine</li>
+          <li>TSD ja KMD esitamine tähtajaks</li>
+          <li>Igakuine puuduvate dokumentide nimekiri</li>
+          <li>Konsultatsioon jooksvates küsimustes</li>
+          <li>Programmitasu 5 € kuus on hinnas</li>
+        </ul>
+      </article>
+      <article>
+        <div><div class="tag">Kord aastas</div><h3>Majandusaasta aruanne</h3></div>
+        <div class="p"><span>alates</span>75 €</div>
+        <ul>
+          <li>Aruande koostamine ja esitamise abi e-äriregistris</li>
+          <li>Igakuise raamatupidamise klientidel aasta jooksul ettevalmistatud</li>
+          <li>Teeme ka siis, kui igapäevane raamatupidamine on ettevõtja enda käes</li>
+          <li class="no">Konsultatsioon eraldi kokkuleppel</li>
+        </ul>
+      </article>
+    </div>
+    <div class="extra">
+      <div>
+        <h3>Lisatööd</h3>
+        <table>
+          <tr><td>Palgaarvestus</td><td>kokkuleppel</td></tr>
+          <tr><td>Konsultatsioon aastaaruande ja deklaratsioonide klientidele</td><td>kokkuleppel</td></tr>
+          <tr><td>Eelmiste perioodide korrastamine või parandamine</td><td>kokkuleppel</td></tr>
+          <tr><td>Statistika- ja muud aruanded</td><td>kokkuleppel</td></tr>
+        </table>
+      </div>
+      <div class="own">
+        <div><h3>Soovid personaalset pakkumist?</h3><p style="margin-top:10px">Kirjuta, millega ettevõte tegeleb ja mis sulle oluline on. Paneme kokku lahenduse, mis sobib just sinu mahu ja eelarvega.</p></div>
+        <a class="btn" href="#kontakt">Võta ühendust</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ar{background:var(--red);color:#fff}
+.ar .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 64px;align-items:center}
+.ar p{font-size:17px;max-width:36em}
+.ar p+p{margin-top:12px}
+.ar .date{font-family:"Inter Tight",sans-serif;font-weight:700;font-size:clamp(44px,7vw,84px);line-height:1;letter-spacing:-.03em;white-space:nowrap}
+.ar .date small{display:block;font-size:17px;font-weight:600;letter-spacing:0;margin-top:8px}
+.ar .btn{border-color:#fff;color:#fff;margin-top:22px}
+.ar .btn:hover{background:#fff;color:var(--red)}
+@media(max-width:800px){.ar .cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band ar" id="aastaaruanne">
+  <div class="wrap cols">
+    <div>
+      <h2>2026. aasta aruanne: alusta jaanuaris</h2>
+      <p style="margin-top:16px">Kui dokumendid on koos talve lõpuks, jõuame küsimused rahulikult läbi käia enne kevadist tipphooaega.</p>
+      <p>Teeme aruande ka ettevõttele, kelle igapäevane raamatupidamine on ettevõtja enda käes. Alustame lühikese küsimustikuga, et näha, mis on aasta jooksul tehtud.</p>
+      <a class="btn" href="#kontakt">Broneeri aeg</a>
+    </div>
+    <div class="date">30.06.2027<small>Esitamise tähtaeg kalendriaastaga ettevõttele</small></div>
+  </div>
+</section>
+
+<style>
+.faq .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:24px 64px}
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--red)}
+details[open] summary::after{content:"–"}
+details p{color:var(--soft);padding-bottom:18px}
+@media(max-width:900px){.faq .cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band faq">
+  <div class="wrap cols">
+    <h2>Korduvad küsimused</h2>
+    <div>
+      <details><summary>Kas konsultatsioon on hinnas?</summary><p>Igakuise raamatupidamise klientidel on jooksvad küsimused hinnas. Ainult deklaratsioonide ja aastaaruande klientidele pakume konsultatsiooni eraldi kokkuleppel.</p></details>
+      <details><summary>Kas pean raamatupidamisprogrammi vahetama?</summary><p>Ei pea, kui kasutad Merit Aktivat või e-arveldajat. Muu tarkvara puhul vaatame koos, kas üleminek on mõistlik.</p></details>
+      <details><summary>Kuidas toimub üleminek eelmiselt raamatupidajalt?</summary><p>Alustame uue kuu algusest. Vajame eelmise perioodi saldosid ja ligipääsu raamatupidamisprogrammile ning lepime üleandmise eelmise raamatupidajaga kokku.</p></details>
+      <details><summary>Kes vastutab algdokumentide eest?</summary><p>Algdokumendid on ettevõtja vastutusel. Igakuise raamatupidamise klientidele anname igal kuul teada, mis on puudu, et midagi ei jääks aasta lõpuni ootama.</p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--ink);color:var(--bg)}
+.contact .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 64px;align-items:start}
+.contact .intro{opacity:.85;margin-top:14px;max-width:34em}
+.ask{margin:22px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;font-size:15px}
+.ask li{padding-left:20px;position:relative;opacity:.9}
+.ask li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;background:var(--red)}
+.contact .small{margin-top:18px;font-size:14px;opacity:.7}
+.links{display:grid;gap:14px}
+.links a{display:block;font-family:"Inter Tight",sans-serif;font-weight:700;font-size:clamp(22px,3vw,34px);text-decoration:none;overflow-wrap:anywhere;border-bottom:2px solid color-mix(in srgb,var(--bg) 30%,transparent);padding-bottom:8px}
+.links a:hover{border-color:var(--red)}
+.links span{display:block;font-size:14px;opacity:.7;margin-bottom:2px}
+@media(max-width:800px){.contact .cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.ask{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="kontakt">
+  <div class="wrap cols">
+    <div>
+      <h2>Küsi hinnapakkumist</h2>
+      <p class="intro">Pakkumise tegemiseks aitab, kui kirjutad:</p>
+      <ul class="ask">
+        <li>millega ettevõte tegeleb</li>
+        <li>mitu ostu- ja müügiarvet kuus tuleb</li>
+        <li>kas on töötajaid</li>
+        <li>kas oled käibemaksukohustuslane</li>
+        <li>kas on välismaa või EL-i tehinguid</li>
+        <li>kas on ladu või põhivara</li>
+      </ul>
+      <p class="small">Kõike ei pea kohe teadma. Täpsema küsimustiku saadame pärast esimest kirja.</p>
+    </div>
+    <div class="links">
+      <div><span>E-post</span><a href="mailto:kaidex.ou@gmail.com">kaidex.ou@gmail.com</a></div>
+      <p class="small">Vastame tavaliselt paari päeva jooksul. Soovi korral lepime kokku telefonikõne või veebikohtumise, et saaksime tuttavaks ja sinu ettevõtte vajadused rahulikult läbi rääkida.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <span>Käidex OÜ · registrikood 16243816</span>
+    <span>See leht ei kasuta küpsiseid ega jälgimist.</span>
+  </div>
+</footer>
+
+<script>
+{
+  const n = document.querySelector('.nums');
+  const keys = [1, 5, 10, 15, 20, 25, 31];
+  n.innerHTML = Array.from({length: 31}, (_, i) => {
+    const d = i + 1;
+    return '<span' + (keys.includes(d) ? ' class="k">' : '>') + d + '</span>';
+  }).join('');
+}
+</script>
+</body>
+</html>
